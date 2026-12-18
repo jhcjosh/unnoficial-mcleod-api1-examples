@@ -30,27 +30,40 @@ mcleod-api1-docs/
 ├── auth/
 │   └── authentication.md       # Explaining the different types of authentication in API1
 ├── API1/
-│   ├── Callin/                 
-│   │   ├── /callins/new        # Returns object with configured defaults and structure.
-│   │   ├── /callins/search     # Searches for all Callins matching request parameters.
-│   │   ├── /callins/{id}       # Retreives the callin record for the specified ID.
-│   │   └── /callins/create     # Creates a Callin Row Record.
-│   ├── Carrier/                
-│   │   ├──          
-│   ├── CarrierDispatch/        
-│   │   ├──          
-│   ├── City/                   
-│   │   ├── get-stops.md        
-│   │   └── update-stop.md      
-│   ├── Imaging/                
+│   ├── Callin/
+│   │   ├── README.md           # Description of usecases, and advisories about each resource.                  
+│   │   ├── /callins/new        # GET: Returns object with configured defaults and structure.
+│   │   ├── /callins/search     # GET: Searches for all Callins matching request parameters.
+│   │   ├── /callins/{id}       # GET: Retreives the callin record for the specified ID.
+│   │   └── /callins/create     # PUT: Creates a Callin Row Record.
+│   ├── Carrier/
+│   │   ├── README.md           # Description of usecases, and advisories about each resource.                
+│   │   ├── /carriers           # GET: Returns object with configured defaults and structure.
+│   │   ├── /carriers/search    # GET: Searches the database for carriers matching the given request parameters.
+│   │   ├── /carriers/{id}      # GET: Retreives the payee for the carrier id.
+│   ├── CarrierDispatch/
+│   │   ├── README.md                                       # Description of usecases, and advisories about each resource.        
+│   │   ├── /carrierDispatch/assign/{movementId}            # POST: Assigns the given carrierId to the movementId.
+│   │   ├── /carrierDispatch/cancel/{movementId}            # POST: Removes a carrier from movementId and resets the order back to A Status.
+│   │   ├── /carrierDispatch/clearCarrier/{movementId}      # POST: Clears the carrier assigned to the movement.
+│   │   ├── /carrierDispatch/clearStop/{stopId}             # POST: Clears the specified stop using the parameters given.
+│   ├── City/
+│   │   ├── README.md           # Description of usecases, and advisories about each resource.                    
+│   │   └── /cities             # Returns city ID based on given queries            
+│   ├── Imaging/
+│   │   ├── README.md           # Description of usecases, and advisories about each resource.                 
 │   │   ├── 
-│   ├── Location/               
+│   ├── Location/
+│   │   ├── README.md           # Description of usecases, and advisories about each resource.                
 │   │   ├── 
-│   ├── Movement/               
+│   ├── Movement/
+│   │   ├── README.md           # Description of usecases, and advisories about each resource.                
 │   │   ├── 
-│   ├── Order/                  
+│   ├── Order/
+│   │   ├── README.md           # Description of usecases, and advisories about each resource.                   
 │   │   ├── 
 │   ├── Stop/
+│   │   ├── README.md           # Description of usecases, and advisories about each resource. 
 │   │   ├── 
 └── shared/
     ├── headers.md              # Required headers (X-Api-Key, X-Mcld-Tenant)
