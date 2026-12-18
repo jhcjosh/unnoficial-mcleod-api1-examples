@@ -1,0 +1,50 @@
+# UNNOFICIAL MCLEOD API USAGE EXAMPLES
+
+Main API Docs: https://innovationhub.mcleodsoftware.com/McLeodAPIdocs
+
+### CURRENTLY AVAILABLE SNIPPETS
+1. PYTHON
+
+### FUTURE PLANNED SNIPPETS
+1. C++
+2. RUST
+
+### USAGE
+
+To use these snippets you will need to have a license for the McLeod API.  These are API v1 snippets, and each one has a set of requirements which will be in their own readmes.  
+
+Keep in mind, I'm only including ones that I have explicitly used, either in the past or the future.  I will also document the things that it DID do, and the things that it did NOT do.
+
+I'm also only using these from a cloud-hosted standpoint, and do not have experience with self-hosted ("Direct") McLeod API Calls.
+
+### Folder Structure
+
+mcleod-api-docs/
+├── README.md                   # Overview, base URLs, and authentication setup
+├── auth/
+│   └── authentication.md       # Client credentials token request
+├── API1/
+│   ├── Callin/                 
+│   │   ├── /callins/new        # Returns object with configured defaults and structure.
+│   │   ├── /callins/search     # Searches for all Callins matching request parameters.
+│   │   ├── 
+│   ├── Carrier/                
+│   │   ├──          
+│   ├── CarrierDispatch/        
+│   │   ├──          
+│   ├── City/                   
+│   │   ├── get-stops.md        
+│   │   └── update-stop.md      
+│   ├── Imaging/                
+│   │   ├── 
+│   ├── Location/               
+│   │   ├── 
+│   ├── Movement/               
+│   │   ├── 
+│   ├── Order/                  
+│   │   ├── 
+│   ├── Stop/
+│   │   ├── 
+└── shared/
+    ├── headers.md              # Required headers (X-Api-Key, X-Mcld-Tenant)
+    └── error-codes.md          # Standard HTTP status responses
