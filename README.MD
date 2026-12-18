@@ -33,7 +33,8 @@ mcleod-api1-docs/
 │   ├── Callin/                 
 │   │   ├── /callins/new        # Returns object with configured defaults and structure.
 │   │   ├── /callins/search     # Searches for all Callins matching request parameters.
-│   │   ├── 
+│   │   ├── /callins/{id}       # Retreives the callin record for the specified ID.
+│   │   └── /callins/create     # Creates a Callin Row Record.
 │   ├── Carrier/                
 │   │   ├──          
 │   ├── CarrierDispatch/        
