@@ -56,7 +56,10 @@ mcleod-api1-docs/
     └── error-codes.md          # Standard HTTP status responses
 
 ```
+### How I actually use these modules
+I have these set in a place where I gave an LLM direct access to.  The LLM is only allowed access to the GET files unless i explicitly unlock it.  That way i can ask an LLM about bits of data, and generate bespoke reporting on the fly.
 
+I also have several independent processes (not documented here) that directly reference these files to do things like automate rate con intake to automatically create loads from rate confirmations.
 
 ## License
 
