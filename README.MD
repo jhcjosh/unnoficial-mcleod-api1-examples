@@ -50,7 +50,11 @@ mcleod-api1-docs/
 │   │   └── /carrierDispatch/setPay/{movementId}            # POST: Clears the specified stop using the parameters given.
 │   ├── City/
 │   │   ├── README.md           # Description of usecases, and advisories about each resource.                    
-│   │   └── /cities             # Returns city ID based on given queries            
+│   │   └── /cities             # GET: Returns city ID based on given queries 
+│   ├── Customer/
+│   │   ├── README.md               # Description of usecases, and advisories about each resource.                    
+│   │   ├── /customers              # GET: Retreives a list of customers with a full or partial name match to the given query. 
+│   │   ├── /customers/new          # GET: Returns a customer object with configured defaults and structure.           
 │   ├── Imaging/
 │   │   ├── README.md           # Description of usecases, and advisories about each resource.                 
 │   │   ├── 
