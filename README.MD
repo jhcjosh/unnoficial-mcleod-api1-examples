@@ -19,10 +19,10 @@ I'm also only using these from a cloud-hosted standpoint, and do not have experi
 
 ### Folder Structure
 ```
-mcleod-api-docs/
+mcleod-api1-docs/
 ├── README.md                   # Overview, base URLs, and authentication setup
 ├── auth/
-│   └── authentication.md       # Client credentials token request
+│   └── authentication.md       # Explaining the different types of authentication in API1
 ├── API1/
 │   ├── Callin/                 
 │   │   ├── /callins/new        # Returns object with configured defaults and structure.
