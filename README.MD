@@ -2,8 +2,10 @@
 
 Main API Docs: [McLeod API1 Docs](https://innovationhub.mcleodsoftware.com/McLeodAPIdocs)
 
+I am not directly affiliated with McLeod, I am just another McLeod customer leveraging the API to do cool things like automating tasks.
+
 ### CURRENTLY AVAILABLE SNIPPETS
-1. PYTHON
+1. Python - Sanitizing my own used snippets and uploading them.
 
 ### FUTURE PLANNED SNIPPETS
 1. C++
