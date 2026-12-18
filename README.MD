@@ -22,11 +22,8 @@ I'm also only using these from a cloud-hosted standpoint, and do not have experi
 mcleod-api-docs/
 
 ├── README.md                   # Overview, base URLs, and authentication setup
-
 ├── auth/
-
 │   └── authentication.md       # Client credentials token request
-
 ├── API1/
 
 │   ├── Callin/                 
