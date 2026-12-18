@@ -20,11 +20,17 @@ I'm also only using these from a cloud-hosted standpoint, and do not have experi
 ### Folder Structure
 
 mcleod-api-docs/
+
 ├── README.md                   # Overview, base URLs, and authentication setup
+
 ├── auth/
+
 │   └── authentication.md       # Client credentials token request
+
 ├── API1/
+
 │   ├── Callin/                 
+
 │   │   ├── /callins/new        # Returns object with configured defaults and structure.
 │   │   ├── /callins/search     # Searches for all Callins matching request parameters.
 │   │   ├── 
