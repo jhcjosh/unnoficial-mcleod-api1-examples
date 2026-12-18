@@ -25,9 +25,7 @@ mcleod-api-docs/
 ├── auth/
 │   └── authentication.md       # Client credentials token request
 ├── API1/
-
 │   ├── Callin/                 
-
 │   │   ├── /callins/new        # Returns object with configured defaults and structure.
 │   │   ├── /callins/search     # Searches for all Callins matching request parameters.
 │   │   ├── 
