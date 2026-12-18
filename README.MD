@@ -50,3 +50,8 @@ mcleod-api-docs/
     └── error-codes.md          # Standard HTTP status responses
 
 ```
+
+
+## License
+
+This project is licensed under the [Apache-2.0 License](./LICENSE) — feel free to use, modify, and distribute these examples in personal or commercial projects.
