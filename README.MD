@@ -18,9 +18,8 @@ Keep in mind, I'm only including ones that I have explicitly used, either in the
 I'm also only using these from a cloud-hosted standpoint, and do not have experience with self-hosted ("Direct") McLeod API Calls.
 
 ### Folder Structure
-
+```
 mcleod-api-docs/
-
 ├── README.md                   # Overview, base URLs, and authentication setup
 ├── auth/
 │   └── authentication.md       # Client credentials token request
@@ -49,3 +48,5 @@ mcleod-api-docs/
 └── shared/
     ├── headers.md              # Required headers (X-Api-Key, X-Mcld-Tenant)
     └── error-codes.md          # Standard HTTP status responses
+
+```
