@@ -40,13 +40,14 @@ mcleod-api1-docs/
 │   │   ├── README.md           # Description of usecases, and advisories about each resource.                
 │   │   ├── /carriers           # GET: Returns object with configured defaults and structure.
 │   │   ├── /carriers/search    # GET: Searches the database for carriers matching the given request parameters.
-│   │   ├── /carriers/{id}      # GET: Retreives the payee for the carrier id.
+│   │   └── /carriers/{id}      # GET: Retreives the payee for the carrier id.
 │   ├── CarrierDispatch/
 │   │   ├── README.md                                       # Description of usecases, and advisories about each resource.        
 │   │   ├── /carrierDispatch/assign/{movementId}            # POST: Assigns the given carrierId to the movementId.
 │   │   ├── /carrierDispatch/cancel/{movementId}            # POST: Removes a carrier from movementId and resets the order back to A Status.
 │   │   ├── /carrierDispatch/clearCarrier/{movementId}      # POST: Clears the carrier assigned to the movement.
 │   │   ├── /carrierDispatch/clearStop/{stopId}             # POST: Clears the specified stop using the parameters given.
+│   │   └── /carrierDispatch/setPay/{movementId}            # POST: Clears the specified stop using the parameters given.
 │   ├── City/
 │   │   ├── README.md           # Description of usecases, and advisories about each resource.                    
 │   │   └── /cities             # Returns city ID based on given queries            
