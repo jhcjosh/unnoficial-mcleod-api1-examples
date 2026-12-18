@@ -24,5 +24,7 @@ Thanks for contributing! Because McLeod's API documentation can be sparse in pla
 
 **Automated bots and unreviewed LLM-generated pull requests are strictly forbidden.**
 
-Using an LLM to help draft or clean up your documentation is fine, **provided you have personally tested the code against a live or sandbox McLeod environment** and reviewed every line before submitting. Untested, hallucinated endpoints or boilerplate PRs will be closed immediately.
+Using an LLM to help draft or clean up your documentation is fine, **provided you have personally tested the code against a live or sandbox McLeod environment** and reviewed every line before submitting. 
+
+Untested, hallucinated endpoints or boilerplate PRs will be closed immediately.  Repeated untested, hallucinated, or falsified submissions will be closed immediately and may result in your account being blocked from contributing to or interacting with this repository, at my sole discretion.
 
