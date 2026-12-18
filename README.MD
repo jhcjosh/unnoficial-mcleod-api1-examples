@@ -19,6 +19,10 @@ Keep in mind, I'm only including ones that I have explicitly used, either in the
 
 I'm also only using these from a cloud-hosted standpoint, and do not have experience with self-hosted ("Direct") McLeod API Calls.
 
+### Security in Code
+
+I use .env files on my ubuntu-server to be able to not include my credentials, keys, etc in my code.  I strongly recommend you do the same.
+
 ### Folder Structure
 ```
 mcleod-api1-docs/
