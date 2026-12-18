@@ -1,6 +1,6 @@
 # UNNOFICIAL MCLEOD API USAGE EXAMPLES
 
-Main API Docs: https://innovationhub.mcleodsoftware.com/McLeodAPIdocs
+Main API Docs: [McLeod API Docs](https://innovationhub.mcleodsoftware.com/McLeodAPIdocs)
 
 ### CURRENTLY AVAILABLE SNIPPETS
 1. PYTHON
