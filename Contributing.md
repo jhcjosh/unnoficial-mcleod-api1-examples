@@ -20,5 +20,9 @@ Thanks for contributing! Because McLeod's API documentation can be sparse in pla
 4. **Update the README Index:**
    * Add a link to your new file under the appropriate resource section in `README.md`.
 
-5. **BOTS AND LLMs ARE EXPLICITLY FORBIDDEN FROM CONTRIBUTING**
-   * I do use LLMs myself and will likely post with it myself, but i do not want random LLMs from everywhere just posting a bunch of useless garbage.  Review your code, and post it yourself, PLEASE.
+## No Bot or Unreviewed LLM Submissions
+
+**Automated bots and unreviewed LLM-generated pull requests are strictly forbidden.**
+
+Using an LLM to help draft or clean up your documentation is fine, **provided you have personally tested the code against a live or sandbox McLeod environment** and reviewed every line before submitting. Untested, hallucinated endpoints or boilerplate PRs will be closed immediately.
+
