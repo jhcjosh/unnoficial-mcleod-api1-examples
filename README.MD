@@ -7,10 +7,6 @@ I am not directly affiliated with McLeod, I am just another McLeod customer leve
 ### CURRENTLY AVAILABLE SNIPPETS
 1. Python - Sanitizing my own used snippets and uploading them.
 
-### FUTURE PLANNED SNIPPETS
-1. C++
-2. RUST
-
 ### USAGE
 
 To use these snippets you will need to have a license for the McLeod API.  These are API v1 snippets, and each one has a set of requirements which will be in their own readmes.  
